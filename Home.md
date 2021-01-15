@@ -11,3 +11,7 @@
 1. oneplus7*
 
  ![One Plus](https://www.gizmochina.com/wp-content/uploads/2020/03/OnePlus-8-1.jpg)
+
+
+
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPnm905oQ4xcMRi7SnnfP2oHWZOCRVGTNBYQ&usqp=CAU
