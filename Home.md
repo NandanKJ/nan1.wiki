@@ -1,0 +1,10 @@
+# yo
+## yo guys### [link1](https://www.google.com/search?q=oneplus&oq=oneplus&aqs=chrome..69i57j0i433l3j0i395i433l2j0i395j0i131i395i433.9675j1j7&sourceid=chrome&ie=UTF-8)Welcome to the nan1 wiki!
+
+* nord
+* oneplus8
+* oneplus7* 
+
+1. nord
+1. oneplus8
+1. oneplus7* 
