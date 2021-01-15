@@ -14,4 +14,10 @@
 
 
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPnm905oQ4xcMRi7SnnfP2oHWZOCRVGTNBYQ&usqp=CAU
+![nord](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPnm905oQ4xcMRi7SnnfP2oHWZOCRVGTNBYQ&usqp=CAU)
+
+|sl.no|mobile|price|
+|-----|------|-----|
+|1|nord|25000|
+|2|oneplus7t|40000|
+
